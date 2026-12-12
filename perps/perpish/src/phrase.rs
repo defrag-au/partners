@@ -618,14 +618,13 @@ impl Clause {
         }
 
         let mut words = Vec::new();
-        if with_address
-            && let Some(term) = &self.address {
-                let mut address = term_words(term, lexicon)?;
-                if let Some(last) = address.last_mut() {
-                    last.push(',');
-                }
-                words.extend(address);
+        if with_address && let Some(term) = &self.address {
+            let mut address = term_words(term, lexicon)?;
+            if let Some(last) = address.last_mut() {
+                last.push(',');
             }
+            words.extend(address);
+        }
         if let Some(term) = &self.subject {
             words.extend(term_words(term, lexicon)?);
         }
