@@ -1,0 +1,21 @@
+[package]
+name = "perpish"
+description = "Perpish — the naming language of Dr. Vape's clones: phonology, morphology, lexicon and a deterministic name generator."
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+edition.workspace = true
+# The lexicon under `data/` is CC BY 4.0, not the code licence; the notice
+# travels with the published crate.
+include = ["src/**", "data/**", "examples/**", "README.md"]
+
+# Pure on purpose: no I/O, no dependencies, no wasm-bindgen. The same crate
+# serves the compositor's generation pass, the Ascension phrase layer, and
+# anything built on the language — a worker, a wasm page or a macroquad game;
+# the RNG and romanization are pinned so a seed reproduces a name.
+[dependencies]
+
+[lints]
+workspace = true

@@ -1,0 +1,14 @@
+/target
+.direnv/
+.envrc.local
+.env
+.dev.vars
+.wrangler
+node_modules
+.DS_Store
+
+# Claude Code personal overrides
+.claude/settings.local.json
+
+# Agent scratch — screenshots, captures
+.tmp/

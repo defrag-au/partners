@@ -1,0 +1,16 @@
+# Perpish name frames — pipe-separated (id|slots|weight)
+#
+# `root` draws any common root; `body`, `gear`, `food` and `animal` draw a
+# class root and make the compounds semantic rather than random. `loan` draws a
+# borrowed word and `dim` gives it a street-name ending.
+#
+# weight 0 disables a frame without deleting it.
+id|slots|weight
+personal|root dim|30
+street_agent|root agent|10
+street_pej|root pej|10
+body_compound|root body|15
+gear_compound|root gear|10
+food_compound|root food|10
+animal_compound|root animal|5
+loan|loan dim|10

@@ -1,0 +1,490 @@
+# Perpish roots — pipe-separated (id|gloss|class|register|roles)
+#
+# `gloss` is designer intent, never player-facing. `class` gives the naming
+# frames something concrete to build from: body, tool, object, food and animal
+# roots make semantic compounds instead of random word-salad. `register`
+# separates the common street creole from the loan layer and the faction
+# dialects; only `common` and `loan` words enter a token name.
+#
+# The common inventory is one syllable of stops, sibilants and liquids with a
+# real coda. Nothing that reads as a cartoon noise (`boop`, `doop`, `sploot`)
+# and nothing from the high-fantasy register (`krag`, `skab`, `vrek`): the
+# first passes read as sound effects or as Orcish because of those.
+#
+# A root is the subject — what the thing is made of, or what it does. The class
+# the lab filed it under is a stem in affixes.psv, never a second root, so a
+# token name never has to carry two meanings at once.
+id|gloss|class|register|roles
+
+# Lab — the equipment and the process
+vek|cell|lab|common|root
+vot|vat|lab|common|root
+sarn|batch|lab|common|root
+splik|splice|lab|common|root
+dron|drone|lab|common|root
+wek|wax|lab|common|root
+zarn|yarn|lab|common|root
+plask|flask|lab|common|root
+brot|broth|lab|common|root
+kult|culture|lab|common|root
+graft|graft|lab|common|root
+kord|cord|lab|common|root
+puls|pulse|lab|common|root
+vant|vent|lab|common|root
+prem|primer|lab|common|root
+titr|titre|lab|common|root
+sek|sequence|lab|common|root
+slev|solvent|lab|common|root
+stam|stem|lab|common|root
+brin|brine|lab|common|root
+
+# Body — what a clone is built from
+grist|gristle|body|common|root
+nub|stump|body|common|root
+mug|face|body|common|root
+brim|brow|body|common|root
+flen|skin|body|common|root
+skarn|shell|body|common|root
+fesk|scale|body|common|root
+zub|tooth|body|common|root
+krel|claw|body|common|root
+drun|gut|body|common|root
+kest|rib|body|common|root
+kart|cartilage|body|common|root
+splek|spleen|body|common|root
+keln|kidney|body|common|root
+hesp|nerve|body|common|root
+bront|lung|body|common|root
+sevn|retina|body|common|root
+plent|bone|body|common|root
+krund|spine|body|common|root
+
+# Defect — what went wrong in the vat
+gub|defect|defect|common|root
+krep|flaw|defect|common|root
+blit|blemish|defect|common|root
+mank|fault|defect|common|root
+rit|fissure|defect|common|root
+gaff|error|defect|common|root
+klot|clot|defect|common|root
+blem|stain|defect|common|root
+
+# Quality — how it turned out
+runt|small / weak|quality|common|root
+glub|bubble|quality|common|root
+glim|gleam|quality|common|root
+zep|spark|quality|common|root
+klam|damp|quality|common|root
+duls|dull|quality|common|root
+brik|brittle|quality|common|root
+slik|slick|quality|common|root
+hul|hollow|quality|common|root
+vild|feral|quality|common|root
+sot|sweet|quality|common|root
+beks|bitter|quality|common|root
+sult|sour|quality|common|root
+prud|proud|quality|common|root
+krem|rich|quality|common|root
+slom|slow|quality|common|root
+
+# Action — what it does
+trok|trade|action|common|root
+plip|drop|action|common|root
+klag|cling|action|common|root
+vok|voice|action|common|root
+jek|jerk|action|common|root
+smer|smear|action|common|root
+tesk|task|action|common|root
+spen|spin|action|common|root
+knet|knead|action|common|root
+spred|spread|action|common|root
+dril|drill|action|common|root
+plet|pleat|action|common|root
+twik|tweak|action|common|root
+smel|smelt|action|common|root
+sert|assert|action|common|root
+grob|grab|action|common|root
+skrap|scrap|action|common|root
+slup|swallow|action|common|root
+brek|break|action|common|root
+
+# Movement
+flon|go|action|common|root
+plun|come|action|common|root
+vand|walk|action|common|root
+dran|run|action|common|root
+plen|enter|action|common|root
+vost|leave|action|common|root
+klim|climb|action|common|root
+plosk|fall|action|common|root
+brend|rise|action|common|root
+slont|follow|action|common|root
+frop|flee|action|common|root
+brelt|reach|action|common|root
+
+# Perception
+glot|see|action|common|root
+hurn|hear|action|common|root
+spet|watch|action|common|root
+trep|find|action|common|root
+flost|lose|action|common|root
+nusp|smell|action|common|root
+
+# Knowing and wanting
+kund|know|action|common|root
+muld|think|action|common|root
+trost|believe|action|common|root
+vend|understand|action|common|root
+meld|remember|action|common|root
+flim|forget|action|common|root
+prak|learn|action|common|root
+lusp|want|action|common|root
+krup|need|action|common|root
+spon|hope|action|common|root
+drend|fear|action|common|root
+
+# Speech
+plom|say|action|common|root
+skolt|tell|action|common|root
+klev|ask|action|common|root
+vask|answer|action|common|root
+plund|call|action|common|root
+sund|sing|action|common|root
+shust|whisper|action|common|root
+skold|shout|action|common|root
+
+# Exchange
+dant|give|action|common|root
+kapt|take|action|common|root
+huld|hold|action|common|root
+kend|keep|action|common|root
+brast|bring|action|common|root
+speld|send|action|common|root
+bant|buy|action|common|root
+spant|sell|action|common|root
+palt|pay|action|common|root
+glant|steal|action|common|root
+
+# Making and handling
+makt|make|action|common|root
+prakt|build|action|common|root
+spold|fix|action|common|root
+kerf|cut|action|common|root
+jund|join|action|common|root
+skord|burn|action|common|root
+worp|wash|action|common|root
+korp|cook|action|common|root
+dulp|dig|action|common|root
+plakt|carry|action|common|root
+flup|fill|action|common|root
+klom|empty|action|common|root
+
+# Together
+hamp|help|action|common|root
+slend|lead|action|common|root
+mort|meet|action|common|root
+sarv|serve|action|common|root
+skalf|fight|action|common|root
+wolt|protect|action|common|root
+
+# Alive
+gliv|live|action|common|root
+dulm|die|action|common|root
+slon|sleep|action|common|root
+sprok|wake|action|common|root
+bost|wait|action|common|root
+
+# Place — where it is kept
+nesk|nest|place|common|root
+dens|den|place|common|root
+holt|hold|place|common|root
+kav|cave|place|common|root
+bunk|bunk|place|common|root
+turm|tower|place|common|root
+kript|crypt|place|common|root
+vult|vault|place|common|root
+
+# Faction — how it organised
+drel|faction|faction|common|root
+klan|clan|faction|common|root
+gild|guild|faction|common|root
+hosp|house|faction|common|root
+
+# Tool — what it was issued
+harn|harness|tool|common|root
+plok|plug|tool|common|root
+span|spanner|tool|common|root
+wron|wrench|tool|common|root
+klem|clamp|tool|common|root
+sif|sieve|tool|common|root
+krank|crank|tool|common|root
+pens|pincer|tool|common|root
+soks|socket|tool|common|root
+gaf|hook|tool|common|root
+lans|lance|tool|common|root
+skru|screw|tool|common|root
+pomp|pump|tool|common|root
+
+# Object — what it was left holding
+lomp|lamp|object|common|root
+bosk|box|object|common|root
+sak|sack|object|common|root
+tisk|tin|object|common|root
+gloz|glass|object|common|root
+jark|jar|object|common|root
+kork|cork|object|common|root
+krat|crate|object|common|root
+balt|belt|object|common|root
+brod|nail|object|common|root
+
+# Food — what it was fed
+soop|soup|food|common|root
+snak|snack|food|common|root
+grot|groats|food|common|root
+kern|kernel|food|common|root
+mus|mash|food|common|root
+suk|sugar|food|common|root
+sal|salt|food|common|root
+frum|crumb|food|common|root
+skem|skim|food|common|root
+krum|crust|food|common|root
+yest|yeast|food|common|root
+
+# Animal — what it was grown beside
+kreb|crab|animal|common|root
+grol|grub|animal|common|root
+mott|moth|animal|common|root
+slub|slug|animal|common|root
+wosp|wasp|animal|common|root
+tik|tick|animal|common|root
+moul|mole|animal|common|root
+jell|jellyfish|animal|common|root
+kril|krill|animal|common|root
+
+# Coin — what it is paid in
+mok|coin|coin|common|root
+skek|coin|coin|common|root
+mork|mark|coin|common|root
+tal|tally|coin|common|root
+pund|pound|coin|common|root
+
+# ————— Everyday vocabulary —————
+# Added for dialogue rather than for naming: the world a conversation is about,
+# not the files a Perp is kept in. Same shape as everything above — one closed
+# syllable, stops and sibilants, nothing that reads as English.
+
+# Food and drink
+klen|bread|food|common|root
+morb|meat|food|common|root
+spil|fish|food|common|root
+flok|fruit|food|common|root
+grod|root|food|common|root
+torv|grain|food|common|root
+nult|milk|food|common|root
+vasp|water|food|common|root
+glab|oil|food|common|root
+svek|honey|food|common|root
+klob|egg|food|common|root
+trup|cheese|food|common|root
+spek|herb|food|common|root
+spung|mushroom|food|common|root
+bruk|berry|food|common|root
+brud|nut|food|common|root
+plost|cake|food|common|root
+glup|stew|food|common|root
+skelt|vinegar|food|common|root
+pulv|ash|food|common|root
+
+# The city and what is outside it
+brog|city|place|common|root
+strad|street|place|common|root
+dorn|house|place|common|root
+plad|room|place|common|root
+golt|door|place|common|root
+gaut|gate|place|common|root
+brask|wall|place|common|root
+flot|floor|place|common|root
+skal|roof|place|common|root
+bram|market|place|common|root
+glod|yard|place|common|root
+jurn|bridge|place|common|root
+plon|road|place|common|root
+klup|well|place|common|root
+spor|shrine|place|common|root
+ferd|workshop|place|common|root
+dras|ruins|place|common|root
+fenn|field|place|common|root
+blun|hill|place|common|root
+pliv|river|place|common|root
+
+# Things you pick up
+tord|rope|object|common|root
+vebt|cloth|object|common|root
+plir|needle|object|common|root
+sliv|blade|object|common|root
+komb|bowl|object|common|root
+kubt|cup|object|common|root
+fland|plate|object|common|root
+stol|chair|object|common|root
+talb|table|object|common|root
+nokt|bed|object|common|root
+varm|blanket|object|common|root
+vedr|mirror|object|common|root
+kilp|key|object|common|root
+lokt|lock|object|common|root
+sern|chain|object|common|root
+bolk|bottle|object|common|root
+hurl|wheel|object|common|root
+murr|knot|object|common|root
+
+# Creatures
+sprit|bird|animal|common|root
+trib|rat|animal|common|root
+lupk|hound|animal|common|root
+zowl|cat|animal|common|root
+krib|insect|animal|common|root
+virm|worm|animal|common|root
+zilp|snake|animal|common|root
+nask|spider|animal|common|root
+flit|bat|animal|common|root
+hupt|owl|animal|common|root
+kraw|crow|animal|common|root
+slin|eel|animal|common|root
+klak|beetle|animal|common|root
+pluv|frog|animal|common|root
+
+# The body
+melk|head|body|common|root
+glit|eye|body|common|root
+hork|ear|body|common|root
+vaum|mouth|body|common|root
+nurl|nose|body|common|root
+halp|hand|body|common|root
+hobt|foot|body|common|root
+shold|arm|body|common|root
+stilk|leg|body|common|root
+drunt|heart|body|common|root
+vekt|blood|body|common|root
+swuf|breath|body|common|root
+tresk|hair|body|common|root
+dors|back|body|common|root
+vint|neck|body|common|root
+pild|finger|body|common|root
+
+# How things are
+tefk|hot|quality|common|root
+snir|cold|quality|common|root
+slosk|wet|quality|common|root
+zorp|dry|quality|common|root
+grav|old|quality|common|root
+yulp|young|quality|common|root
+skom|good|quality|common|root
+nark|bad|quality|common|root
+tarn|long|quality|common|root
+glups|short|quality|common|root
+tunk|heavy|quality|common|root
+relm|light|quality|common|root
+frip|fast|quality|common|root
+tolt|hard|quality|common|root
+vusp|soft|quality|common|root
+swenk|clean|quality|common|root
+slurd|dirty|quality|common|root
+boft|loud|quality|common|root
+zilm|quiet|quality|common|root
+drem|dark|quality|common|root
+
+# Tools
+skriv|knife|tool|common|root
+bamp|hammer|tool|common|root
+zarp|saw|tool|common|root
+dulf|spade|tool|common|root
+klet|axe|tool|common|root
+pult|lever|tool|common|root
+
+# Harm and illness
+klint|wound|defect|common|root
+skarp|scar|defect|common|root
+frem|fever|defect|common|root
+spuld|rot|defect|common|root
+yask|crack|defect|common|root
+blont|swelling|defect|common|root
+vrip|madness|defect|common|root
+faum|hunger|defect|common|root
+
+# The lab
+tupl|tube|lab|common|root
+flem|burner|lab|common|root
+sint|filter|lab|common|root
+tomp|press|lab|common|root
+sept|seal|lab|common|root
+swop|swab|lab|common|root
+sond|probe|lab|common|root
+molv|tray|lab|common|root
+
+# What is owed
+dolk|debt|coin|common|root
+prand|price|coin|common|root
+vomp|wage|coin|common|root
+gont|gift|coin|common|root
+
+# How the factions bind
+hopt|oath|faction|common|root
+frund|feud|faction|common|root
+pakt|truce|faction|common|root
+flam|banner|faction|common|root
+
+# Loan — the thin borrowed layer. Whole lab and kitchen words, never crypto
+# slang: Dr. Vape's own vocabulary, not the street's.
+sok|sock|object|loan|loan
+turnip|turnip|food|loan|loan
+marrow|marrow|food|loan|loan
+lamprey|lamprey|animal|loan|loan
+mouflon|mouflon|animal|loan|loan
+wattle|wattle|animal|loan|loan
+harissa|harissa|food|loan|loan
+pepper|pepper|food|loan|loan
+huklberi|huckleberry|food|loan|loan
+ekler|eclair|food|loan|loan
+radish|radish|food|loan|loan
+mungus|mongoose|animal|loan|loan
+pangolin|pangolin|animal|loan|loan
+oberjin|aubergine|food|loan|loan
+salsify|salsify|food|loan|loan
+sorrel|sorrel|food|loan|loan
+yarrow|yarrow|food|loan|loan
+nettle|nettle|food|loan|loan
+buket|bucket|object|loan|loan
+spatula|spatula|tool|loan|loan
+ladle|ladle|tool|loan|loan
+toaster|toaster|object|loan|loan
+kettle|kettle|object|loan|loan
+mitten|mitten|object|loan|loan
+plunger|plunger|tool|loan|loan
+balak|balaclava|object|loan|loan
+skalpel|scalpel|tool|loan|loan
+bekar|beaker|tool|loan|loan
+petri|petri dish|tool|loan|loan
+syringe|syringe|tool|loan|loan
+klipbard|clipboard|tool|loan|loan
+lanyard|lanyard|object|loan|loan
+barkod|barcode|object|loan|loan
+stapler|stapler|tool|loan|loan
+gasket|gasket|tool|loan|loan
+valve|valve|tool|loan|loan
+sproket|sprocket|tool|loan|loan
+gurney|gurney|tool|loan|loan
+vial|vial|tool|loan|loan
+pipet|pipette|tool|loan|loan
+sutur|suture|tool|loan|loan
+forsep|forceps|tool|loan|loan
+banda|bandage|object|loan|loan
+tork|tourniquet|tool|loan|loan
+termo|thermometer|tool|loan|loan
+kuvet|cuvette|tool|loan|loan
+pepperkorn|peppercorn|food|loan|loan
+
+# Reserved — Dr. Vape and the factions never become a generated name
+vap|creator|reserved|high|reserved
+gen|gene|faction|genovault|reserved
+kraas|chaos|faction|kraashers|reserved
+ast|star|faction|astroschism|reserved

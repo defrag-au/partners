@@ -1,0 +1,45 @@
+# Perpish role designations — pipe-separated (code|name|gloss|weight)
+#
+# The role is the job the lab filed a clone under, and it is what a mission
+# engine gates on. Two rules shape it:
+#
+#   * `name` is the value the collection emits as a `Role` attribute, so it has
+#     to be a word a holder would use. An engine that invents role vocabulary
+#     puts words in the fiction that exist nowhere in the collection.
+#   * `code` is what the designation shows — two uppercase letters, the `CT` in
+#     `CT-7567`. Codes are unique and never collide with a real clone prefix
+#     convention by accident.
+#
+# `weight` is the share of the roster the lab *intended* for that role, as whole
+# percentage points. The shares are relative: the 2% of labels the lab never
+# filed (a bare name, no code, no serial) are drawn outside this table, so a
+# weight of 14 lands at ~13.7% of the finished roster.
+#
+# Revised 2026-12-12 from Damon's role figures. Reject is the largest role at
+# 14%, above Builder and Grower at 8.8% each; the 2026-11-28 shrink to 10% is
+# reversed. The same revision restored the ground-level names the 2026-11-28 pass
+# had replaced — Engineer (was Tech), Mender (was Medic), Sweeper (was Salvager),
+# Delver (was Sapper), Performer (was Influencer), Clerk (was Intern), Broker
+# (was Fence), Surveyor (was Scout) — and added Herald, the lab's voice, at 4.2%.
+# The old names are street titles now — lore only, never metadata.
+#
+# The shares below are whole points; the intended one-decimal figures are the
+# source table this revision was rounded from. `docs/perps-canon.md` §5 still
+# carries the 2026-11-28 names and has not been rewritten yet.
+code|name|gloss|weight
+BL|Builder|raise the city again|9
+GR|Grower|feed it|9
+EN|Engineer|keep the machines running|7
+MD|Mender|fix what came out wrong|7
+SW|Sweeper|bring back what was thrown away|6
+WD|Warden|keep the vaults shut|4
+RN|Runner|carry it between districts|7
+BK|Broker|price the hustle|3
+SV|Surveyor|map what is left|3
+SC|Scribe|keep the record|6
+CL|Clerk|count what is left|5
+DV|Delver|go down for the coin|7
+WG|Wrangler|handle the creatures|4
+PF|Performer|work the crowd|5
+HL|Herald|carry the lab's word|4
+RJ|Reject|failed the specification, kept anyway|14

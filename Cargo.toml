@@ -1,0 +1,19 @@
+[workspace]
+# One directory per partner project, one crate per directory beneath it:
+# `perps/perpish`, later `perps/<the next crate>`. A partner's crates sit
+# together so its licence notes and data travel as one unit.
+members = ["perps/*"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+# Code only. Data a crate ships (a lexicon, a lore table) carries its own
+# licence beside it — see the crate's `data/LICENSE`.
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/defrag-au/partners"
+authors = ["Damon Oehlman <damon@defrag.au>"]
+
+[workspace.lints.rust]
+unsafe_code = "forbid"

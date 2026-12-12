@@ -1,0 +1,72 @@
+# Perpish affixes — pipe-separated (id|gloss|kind|register|roles)
+#
+# The naming suffixes are deliberately concrete and playful: -bert, -tle, -zle,
+# -doo, -duff, -toes, -feet, -plop. They are a street naming layer, not the
+# grammatical core; the high-register collective/place/quality suffixes are
+# reserved for the future phrase layer.
+#
+# The old -ug, -og, -ot, -ash, -orn and -el endings are gone: they were the
+# strongest Orcish and Elvish tells in the first pass.
+id|gloss|kind|register|roles
+ub|diminutive / affectionate|name_suffix|common|dim,token_dim
+it|little|name_suffix|common|dim,token_dim
+et|small|name_suffix|common|dim,token_dim
+ok|dear / cute|name_suffix|common|dim,token_dim
+bert|affectionate|name_suffix|common|dim,token_dim
+let|little|name_suffix|common|dim,token_dim
+tle|tiny|name_suffix|common|dim,token_dim
+zle|silly little|name_suffix|common|dim,token_dim
+gle|wriggly|name_suffix|common|dim
+kle|small odd|name_suffix|common|dim
+dle|soft little|name_suffix|common|dim
+doo|goofy|name_suffix|common|dim,token_dim
+duff|clumsy|name_suffix|common|dim,token_dim
+toes|toes|name_suffix|common|dim
+feet|feet|name_suffix|common|dim
+plop|plop|name_suffix|common|dim,pej
+sokk|sock|name_suffix|common|dim,pej
+o|cute ending|name_suffix|common|dim
+ee|wee|name_suffix|common|dim
+nik|one who does|name_suffix|common|agent,token_street
+ster|one who is|name_suffix|common|agent,token_street
+er|one who|name_suffix|common|agent,token_street
+ard|fool|name_suffix|common|pej,token_street
+rel|scoundrel|name_suffix|common|pej,token_street
+gob|mouth|name_suffix|common|pej
+nubb|stump|name_suffix|common|pej
+blob|blob|name_suffix|common|pej
+snakk|snack|name_suffix|common|pej
+womp|womp|name_suffix|common|pej
+ar|collective|suffix|high|collective
+om|place|suffix|high|place
+sk|quality|suffix|high|quality
+
+# Dr. Vape's filing system. Every creation is logged under a class the way a
+# drug is filed under its stem — but the stems are Perpish, not Latin: open
+# syllables against the closed roots, `a e i u` and never `o`, so the filing is
+# audible at the end of the word. Monosyllabic stems (`-na`, `-tu`) and
+# disyllabic (`-muna`, `-tuli`) keep more than one rhythm in the line.
+na|substance|name_suffix|common|filing,token_filing
+tu|measure|name_suffix|common|filing,token_filing
+sa|fluid|name_suffix|common|filing,token_filing
+li|line|name_suffix|common|filing,token_filing
+ku|vessel|name_suffix|common|filing,token_filing
+mu|name|name_suffix|common|filing,token_filing
+da|pair|name_suffix|common|filing,token_filing
+zu|knowing|name_suffix|common|filing,token_filing
+ri|seed|name_suffix|common|filing,token_filing
+ma|ground|name_suffix|common|filing,token_filing
+su|hand|name_suffix|common|filing,token_filing
+gu|voice|name_suffix|common|filing,token_filing
+muna|stock|name_suffix|common|filing,token_filing
+tuli|trial|name_suffix|common|filing,token_filing
+sari|series|name_suffix|common|filing,token_filing
+kanu|culture|name_suffix|common|filing,token_filing
+luma|batch|name_suffix|common|filing,token_filing
+zuna|strain|name_suffix|common|filing,token_filing
+dara|run|name_suffix|common|filing,token_filing
+kili|sample|name_suffix|common|filing,token_filing
+nagu|vial|name_suffix|common|filing,token_filing
+sulu|thread|name_suffix|common|filing,token_filing
+bata|record|name_suffix|common|filing,token_filing
+meru|lot|name_suffix|common|filing,token_filing
