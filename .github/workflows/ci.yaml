@@ -1,0 +1,74 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize]
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+
+jobs:
+  check-and-test:
+    name: Check & Test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+
+      - name: Rust Cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          cache-on-failure: true
+
+      # `--locked` throughout: a manifest change that forgets its lockfile
+      # update fails here instead of resolving a different graph on the runner.
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets --locked -- -D warnings
+      - run: cargo test --workspace --all-targets --locked
+      # `--all-targets` skips doctests.
+      - run: cargo test --workspace --doc --locked
+
+      # The corpus examples render every documented Perpish line and assert it
+      # against the grammar; a lexicon or grammar change that breaks a line the
+      # book or the canon docs quote fails here.
+      - name: Perpish corpus
+        run: |
+          for example in \
+            perpish_comms perpish_conditionals perpish_lore_reader \
+            perpish_map_notes perpish_mood perpish_phrases perpish_reader \
+            perpish_relatives perpish_reported_speech perpish_sentences
+          do
+            echo "::group::$example"
+            cargo run -q --locked -p perpish --example "$example"
+            echo "::endgroup::"
+          done
+
+  wasm-check:
+    name: WASM Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+
+      - name: Rust Cache
+        uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: "wasm-check"
+          cache-on-failure: true
+
+      # The crates here are meant to be consumed by workers, wasm-bindgen pages
+      # and macroquad games alike, so they must build for bare wasm32 with no
+      # JS glue.
+      - run: cargo check --workspace --target wasm32-unknown-unknown --locked

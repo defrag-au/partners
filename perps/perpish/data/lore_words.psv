@@ -1,0 +1,37 @@
+# Hand-authored lore words — pipe-separated (id|gloss|class)
+#
+# Fixed forms for deliberate cognates and crypto-native vocabulary. These are
+# never generated, so a collision with a source language is intentional and the
+# gloss must carry the meaning it borrows. Phrase-layer only: register `lore`,
+# never a token name.
+#
+# `jeet` and `jeeter` are crypto-native: to leave, and one who leaves. `bags`
+# is a perp's net wealth. `mint` is the lab's creation verb, with the coin sense
+# secondary; `yield` keeps both the financial return and the crop sense.
+# `nemgob` is deliberately NOT a borrowed `cm` or `mod`: the community-manager
+# persona of a premint gets its own pejorative word, `nem` (scold) + `gob`
+# (mouth, the pejorative naming suffix) — a scold-mouth.
+id|gloss|class
+jeet|leave|action
+jeeter|one who leaves|faction
+bags|net wealth|coin
+mint|create a clone / minted coin|action
+yield|return on a stake / crop yield|coin
+burn|decommission|action
+stake|bind to a contract|action
+floor|minimum price|coin
+grail|prized specimen|object
+rekt|ruined|quality
+anon|nameless one|faction
+degen|reckless one|faction
+fud|doubt and alarm|quality
+shill|false praise|action
+flip|resell|action
+rug|abandon|action
+kop|buy|action
+normi|outsider|faction
+trait|inherited mark|quality
+lore|backstory|faction
+unlok|release from the lab|action
+airdrop|free distribution|action
+nemgob|aggressive community manager|faction

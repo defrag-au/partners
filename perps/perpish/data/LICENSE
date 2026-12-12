@@ -1,0 +1,20 @@
+The Perpish lexicon — the files in this directory — is licensed under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+
+  https://creativecommons.org/licenses/by/4.0/
+  Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright 2026 Defrag Pty Ltd.
+
+You may share and adapt the lexicon for any purpose, including commercially,
+provided you give appropriate credit, link to the licence, and indicate if
+changes were made. A suitable credit is:
+
+  Perpish, the language of PERPS — https://github.com/defrag-au/partners
+
+The code that reads this data (everything outside `data/`) is licensed
+separately, under MIT OR Apache-2.0; see the repository root.
+
+The licence covers the language. It grants no right to the PERPS name, its
+artwork or its characters, and does not suggest endorsement by the PERPS
+project.
